@@ -1,0 +1,16 @@
+---
+layout: default
+title: Statics Portfolio Project
+description: Truss Bridge Design for the Ithaca commuity
+technologies:
+  - Hand calculations
+featured: true
+---
+
+# Statics Portfolio Project
+
+Hired to develop a suitable truss design.  
+
+<iframe src="{{ '/assets/statics-portfolio.pdf' | relative_url }}" width="100%" height="900px" style="border: none;"></iframe>
+
+[Download PDF]({{ '/assets/statics-portfolio.pdf' | relative_url }})
